@@ -1,4 +1,4 @@
-package com.tcse.magefixer;
+package com.magefixer;
 
 import android.app.Activity;
 import android.app.AppOpsManager;

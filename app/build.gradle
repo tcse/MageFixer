@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace 'com.tcse.magefixer'
+    namespace 'com.magefixer'
     compileSdk 34
 
     defaultConfig {
